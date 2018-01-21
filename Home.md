@@ -1,2 +1,6 @@
-1. http://google.github.io/android-gradle-dsl/current/index.html
-2. http://dcow.io/android-gradle-plugin-docs/overview-summary.html
+学习方法:
+1. Gradle API
+https://docs.gradle.org/current/javadoc/
+2. Android Plugin DSL Reference
+http://google.github.io/android-gradle-dsl/current/index.html 
+http://dcow.io/android-gradle-plugin-docs/overview-summary.html
